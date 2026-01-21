@@ -1,6 +1,6 @@
 # 🎭 Excuse Generator App
 
-## [🚀 Live Demo]()
+## [🚀 Live Demo](https://react-excuse-app-api-proj-06.vercel.app/)
 
 ## 📋 Overview
 
@@ -59,7 +59,7 @@ src/
 
 #### 1️⃣ Clone the repository
 ```
-git clone https://github.com/Aromalpriyan/React-Catfact-API-Proj-05
+git clone https://github.com/Aromalpriyan/React---Excuse-App-API--Proj-06
 ```
 
 #### 2️⃣ Navigate to the project directory
@@ -104,4 +104,4 @@ https://excuser-three.vercel.app/v1/excuse/
 
 #### Aromal Priyan
 
-#### GitHub: 
+#### GitHub: https://github.com/Aromalpriyan/React---Excuse-App-API--Proj-06
